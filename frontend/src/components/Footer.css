@@ -1,0 +1,28 @@
+
+.footer {
+  background: #0f172a;
+  color: #ffffff;
+  padding: 45px 9%;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.footer h2 {
+  margin-bottom: 12px;
+  color: #5eead4;
+}
+
+.footer p {
+  color: #cbd5e1;
+  line-height: 1.7;
+}
+
+.footer-copyright {
+  font-size: 14px;
+}
